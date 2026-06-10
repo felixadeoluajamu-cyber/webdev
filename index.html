@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web.dev</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <img src="https://www.gstatic.com/devrel-devsite/prod/v1b953b434e2033f0160fd97c99360ee5d4d0a613449c2a694360a72d378b9d8e/web/images/lockup.svg"
+            alt="">
+        <ul class="links">
+            <li><a href="#">Resources</a></li>
+            <li><a href="#">Discover</a></li>
+            <li><a href="#">Baseline</a></li>
+            <li><a href="#">More</a></li>
+            <div class="fo">
+                <img src="/imgi_24_default.png" alt="" style="width: 20px;">
+                <input type="text" placeholder="Search">
+                <div class="slash">
+                    /
+                </div>
+            </div>
+        </ul>
+    </nav>
+
+    <div class="time">
+        <p> Guidance to build modern web experience that work on any browser.</p>
+    </div>
+
+    <div class="work">
+        <p>Chrome is back at Google I/O May 19-20! <a href="">Register now</a></p>
+    </div>
+
+    <section>
+        <div class="damn">
+            <div class="power">
+                <h3 class="header">Building a better <br> web, together </h3>
+                <p>
+                    We want to help you build beautiful, accessible, fast, and secure <br>websites that work
+                    cross-browser, and for all of your users. This <br> is our home for content to help you on that
+                    journey, written by <br>
+                    members of the Chrome team, and external experts who <br>specialize in web development topics such
+                    as accessibility,<br> performance, design, and more.
+                </p>
+            </div>
+
+            <div class="power_two">
+                <img src="https://web.dev/static/images/home-blue_1440.png" alt="">
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="name">
+            <div class="name_one">
+                <img src="https://web.dev/static/images/ai-feature_720.png" alt="">
+
+                <div class="AI">
+                    <h3><a href="">AI and the web</a></h3>
+                    <p>Discover resources created to help you understand and build performant, web-first experiences
+                        with AI.</p>
+                </div>
+
+                <div class="AI-one"><button><a href="">Learn more</a></button></div>
+            </div>
+
+            <div class="name_two">
+                <img src="https://web.dev/static/images/inp-icon-only_720.jpg" alt="">
+
+                <div class="optimize">
+                    <h3><a href="">Optimize INP</a></h3>
+                    <p>Interaction to Next Paint (INP) is now a Core Web Vital metrics. Start measuring and optimizing
+                        your site's INP.</p>
+                </div>
+
+                <div class="optimize-two"><button><a href="">Learn more</a></button></div>
+            </div>
+
+            <div class="name_three">
+                <img src="https://web.dev/static/identity/image/hero-identity_720.png" alt="">
+
+                <div class="pay">
+                    <h3><a href="">Payments & Identity</a></h3>
+                    <p>Read up on the latest features and best practices when it comes to identity and payment
+                        processing.</p>
+                </div>
+
+                <div class="pay-three"><button><a href="">Learn more</a></button></div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="sec_1">
+            <h2>Explore the web platform</h2>
+            <div class="sec_1A">
+                <p>The web platform is a constantly evolving ecosystem of browser features and APIs for developers to
+                    make <br>websites that are easy and delightful to use. These pages are pathways for you to dive into
+                    each part of the web <br> platform on web.dev—at your pace.</p>
+
+                <div class="sec_1B">
+                    <button><a href="">Start exploring</a></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="back">
+        <div class="nam">
+            <div class="name_on">
+                <div class="name_onx">
+                    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAANsAAADmCAMAAABruQABAAAAh1BMVEX39/cAAAD////7+/u5ubnm5uZGRkZmZmbd3d08PDzw8PD29vbj4+PV1dXu7u7z8/O/v7/Hx8fCwsKZmZmUlJSpqaleXl43NzfNzc0nJyd1dXVRUVGXl5fZ2dmDg4OLi4uwsLAwMDBtbW2FhYUgICASEhKhoaFXV1dNTU0XFxciIiJBQUFzc3PDzaQkAAAOCklEQVR4nO1daZfqLAxW0BnXat11xm1m7Kz///fdVkugLaVhaeWe4/Plfc8dS/MUSEIIodV64IEHHnjggQceyIBSSjKgV9xbLDvcOAW92XJ+PL4fErwfj4v58jQN96PJjea9hTRAQqsbRoeXdjmedtGsmxC8t7AaiHkNwmilYCViNQ8H/we/mNckPPaRvBjWR+/5xcRGkWoUqvASjbyllxBbrA2J3XBe9HykR0kQ6Y5EGdZR1y92cZfNniuEvnxs1/3f3/55+1Hxy9WUekMv7rL5Tymlp7/FKewFkxYYcDocBPvZ8vhc2s/f88ALdpSMDnIJz2/RJqA3P6Tw1NWuD7uz+Urejbve3dlRsn+Tifa7mAUItyNhSEedw1bSxPP4ruwo6cmm2WEa6HhTCcHRSdLQan8/dqT7V5wqxzE18BJjfsPZrth3I1KH4JUgw/dij20s7BMlrWmh9w6T5tlRssyL8dmx1t2JlczPvWXTA5Ps8wr8MHIjAyFhzste75vsOkrzan8+dPd1Y6uSm3mH5pZ5ZJO1Sd9L6vbLxkMz+/G+N810HaVZHXJxzez6kjy79ya6jvSyvv7rsJ5PGo/MjFew7tXedTn1+BfU90ZKxr/iu071kqOtzLfsb+rVz5ScxNft6hyXpHsW3xXVb3nIQHR91kFtLyShyOyrEX+IkvAivHRc0zuzU62BTrshOw/qmXREVMrbJp1Y0hHevKjD4Ihu7K5ZH48Ev+K7HbdOW2JortO0b06J4C88O3aChsKH+6jfihYhjstPl7aATgSv/2Vyl8Uw2X9zEdyRoxPBzarVgCqlECadM3K0JfTa630W+Vc5KFdnn664PdVtXrAgfF23ciIIEZbB07tSi2U5OjUFwrdqh3emFkvzCsIcrYUhC5+oxfLMQZylpTiiWfGBWoacnUB07M9cYxDm3MhCW9KBLxpSBHfatzatcO0feUMtFgvsnLklEBzUg0fURIs7N5SLzIDap1fUYicQAqQboylHA6BmM65rAe2BbEaeO+ErNht9VA/I1GbKCdERX7S/CG4J9E04HQE1e+emDvBh1dUdVeSLPfrk3YC8gquDF81vL4xI7c/SELga13MrBB3pjz+SB/dPtMLNBMKdiqASbQYKMVnGzpvG96cb6LZBadt01mkEk3IxwZPXsOAEAiSKSCSxy7lDQ2FcYVSu0R3Hd4ZUKkhwpGuFUpexH+GN3AXTrg/cKLgnQxwzvrJVWm0fuHELjtwCmUCzyhnqBTfuNA8w1LinpjZtXnDj6gTlGUK3ndW/9oMbD3sgOo4H7WZqo+EHNy4vYsZBtz1V/NYTblzgciPPJAYnOaxo0xduoNYrbRxlu1xV3ZbhFvZcA88NOu6jQmJuDCtmW5bbyLmHrMENZhxWQVQoyRy3nus1ng43WJCpo3F0z1o8VUrrDTe+1aSMWfFoa7V/5g836BG1GWANIqy8P9xAlItCago7UoiIpEfcQG6F3YLtX0zoyCNurWH62/KNYh4B6iDa84kbeMzlERDwSSrdl5Zf3CByUmriyGf6C1TcyCduLbKtGJSwXKj0Sa7NOeDGzsQVz5DpcmOLzhJuFEJAKLnsuVES/vU/LtvPReHAlC43GJRj+a8h4IoLZVpzIz2eS9XPHW7Q5dYiaRy2xHwT1hpGS9pzy+aQt98zQulzSzWlfPnCo7SosIott8I5rEx0XpsbZTsfUhVPovSvX7hwmB03ISwv6zltbrCKm8p+Dk4JMtRnx20oZsanEPSAPjdmwKSeMDSH3Diw4iamiQGEuWLA7bXQCG8NNoGx4WcbbsO2DLwZfW4wyGV/Y2oLu8Vqw41mTogA+GzQ5wYTTmLhYFmK3bq34SakQYpY2XAjaTrzUsKN7RrgrJslt+Jx5wRrK26phZO4lJQpLmyijBU36WH+9tlivsGkkigTWLthxbTiVjwanqBv02/gexT/wtQMOlvDSpcUDodf8WbDDZYxhQdATaKzCa24CXFjAUubMQlruIJ9BmMqUTMlTVnZbmntEu4LGnFblTCA2Y1al16fsOHGY/MCDjZ+CV+fFowYmAC0mHb+JJGUgxJceBNubBIX0n3oOW0Kt8BpWa8DeFYVgzhPjLily5yiEWDmDZ+FYrd+E5IYb5hard9a3Ahs8w+wz6iRYWO57qbBF2+gvd3brbuTZ7rpE8OSf8dnXVvHSyjpMG25XeZy0ky4gbcc5N7DRgg+pc1BDI+S0el4OC73pDD9TbhR+RPgsLw756asHkSpvBqUETfyIZUGXC78uUQcNzI5bsvzFEthxi3NDMw5JrBYxB+UwHCjNAkw9Vv6JsKIW6qccjtVEALDn7up5hYri5tl0T8dasYtDQflXCvwgdDuZCU3SsIz+/ufbtKzGbfUoZzWzI2SsWi+dM8YmHF7boJbrNxzVcQ0z5j5y40ExXiIXg2GerjZ6xIylAVW9cqq1DLfrPUkLYkX6J3GcqonmQ2wtG+x2pfVkrziQ8OGm3FLJcrbN2a78WVdJNwo2ajq2fbr5na+PZGLLIPPhT/KX+RGe59tJfDn8My4XTJfGtpivjK+qIuk39TM2hpBNKfrALbGQW4syrlJ9tRywE5nI25sfZ1fv7G1aVXyqCU3rJkzWnez/sn/AXJLsNQk3OSbajngqi0acUt1RiFeAnnK+HCgGTfcGt2IW5qNV5hWEOhFHyUz5XbBnDI0ir2myQiFsAjs5GO334y5tdfD6lcYcUud2IKJhoQotPEucuOHlNRALFWNuKWLqkKqNezjoANd5twQDoLRfEsfKMwqMN7o4GuRm1DtpAKVESeTvUVmxorzGQTD5IXacmtXnaw24Za6xBfJn5j/XpKlh+BW3L4oR4WZM9nLT9WkxLOCYi7YlbcdtwozZ8It3UGU+KxwHAm7ErDkdlGu5ky4pVFlyYkUWMFhlUmBm2RLTYW1W27gTcoGBGgCZHUCW27KLSMDbuz8g+zncM4e6ZkUuXXbelCMfoM8vDQtSJpDAnlIyAWkPTfFas6A2/n2c6lfBZ5J9dE3V9zKV3P6Ob1sukl9fS4aLtjmglupmdPnxiKHJcKe0z/jYpROuJV9R/088zQMVaKgIIEMl9LlhtuP3Mxpc2N+ekm/8GRUXG2CArd8VgUK8lJL2uc6mAUo3eVkzVUfNnXHTb6o0j6Pk3qM27IhBzldqEQMV9yke3O63CaKtm4NwpFMjGvijJtswaN7/o3ZL0W0h7WH0ZTuuEmOieqeW0zDCd+K8kbskgWMvyzZD+CXs7aGk8EgCIJudzQa9Xq9/X48Hm82mzAMZ9ME1xJOpxjJf4t5jZpnadlXVWw9w04VZoGKyMEwr8GleQaaBbL2it/CMTFEYoFPZzIviOHG6+lUaxN/uIEOVIYMuDqo3nDxhxs70VHhc0Cq7eX/6TfsvijXJpW+SaZ+CXENDW4Q7q9SgJTVBiz1XmTc1n3XwHODKhjVlXIgg6IqtOBNvSAWfJSexswANmOqOs4TbtBtlQNNOOBRNeM84QazDbN4gd0YVaUTb7iBkvxALYWg49Qesx/cYL8XV5eWb6Mpt3S84AaH+wsb+CW/h/qTSmPoBTew8eitbLhBSGUNfeAG4atf9I4oVHFQOdbkt0SY5rjxI4L4Qr28SxTqhByem8AqKJWAf16Nq8WEK0hUFYCbgYJahOjb4lOQb1zppN0PfEGml+jNt+VNb8SoHzAilbuUkuf4nT/Yvf2mwX0MXQn5DVtbZF2MhsGLu+CPfrFH+QavTpX3xkAHLFkT6ZGI4Ld9eHXvDwPUSVPG7Uqf5vUczC6hqRM8IGd2kSDllzf6dq8FV3WGNooXSG2fHctmCUEygzORVwgltLy6tEnQc1VFoMtB+AXTzm+6NQedwLEYm8uFKff1/bkBiN8iZnVZppjG5IvzxbX/2c6rEC8l9MPMCfdR22pvwYRbX0zpAgI1e0eXL5J86DmBmovbzcTSdTVceq4Dyueao0EkXiZ/V1NAWzz85EqziVXQVve64jpR2ucaLJJI7lfr0i6HIPtLDdSy5C77u4xLUWG79SPEOYcMvTsFrVOjZQp9HpqedHQiXCLu3hJl6uquu412HRnzpWQto4ZkSqGdinW66wIVrrWu66ZtMhbJPQ8a6jrSFTZVLr2a3kqDzKn7ThNdRzNz4cnohl3ci2im3ueq/llHRuJO2K7Wr5mr1D2vV2FSehTfVrftIfsf8XU/s/o+JZRSuuFc11QT3tjK1pR5GdfDjpJNZvOyGZtKcnUxn3vu2VGyz9bUmDWllYNcoaPnwr0NdoiZrTIveDMNQ5q8u5Ml1/7cuGNHSJgtKnqZNucoJO+fHHLs+qehCwkoGS5zF94e9EvOWYKMCzkYh73kxhQdUELG+epXX/WrR5kgnY88u9+oa0wvJjaa5+8o3jY7HAVpaJQnF9uEaGRALybWi4rJOPlyok2CTGRlxtbHcIjnl5TXHMzeJaWvouF9w2pkMC8KlXTfaxgQaUlQAdeqod3pQpphdG9mCUhr+SOTLZ4sb1E4uqbYiKc3bv+f/OuwN31dfUsfPZ/o/ZklIGSqKMy1/dy9nmbj3iiYDFutyaA76o2ny8XuS84qwbNDa2kNSkbHclH18PMaeMQsASV0Jr/MQQ+7jaWNrAfxDOnY0dvNqI/EbojphYezEa/1ceMxsRtiAbunXWmhRinOu465P9MsaMJv9roquGQS/KzmYbfKDnqGxILR7vi0+OvLFeh3/29x2gT0P+MFuNloOuiON9PTMorm83kULU/Tzbg7uBUy/y9pZcBdkZyP8sADDzzwwAMPPPDAAw884Bb/APn/tenYfEW+AAAAAElFTkSuQmCC"
+                        alt="">
+                </div>
+
+                <div class="AI-x">
+                    <h3><a href="">HTML</a></h3>
+                    <p>HTML is the document layer of the web, providing structure and semantics for pages</p>
+                </div>
+
+                <div class="AI-one"><button><a href="">Learn more</a></button></div>
+            </div>
+
+            <div class="name_tw">
+                <div class="name_twx">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkZg-8r1eDIzqMbdo_N5dKkacpMJtDdXmi8g&s"
+                        alt="">
+                </div>
+
+                <div class="optimizx">
+                    <h3><a href="">CSS</a></h3>
+                    <p>CSS is the presentation layer of the web, and allows you to make your web pages look exactly like
+                        you imagine.</p>
+                </div>
+
+                <div class="optimize-two"><button><a href="">Learn more</a></button></div>
+            </div>
+
+            <div class="name_thre">
+                <div class="name_threx">
+                    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEAAADhCAMAAAAJbSJIAAAAgVBMVEX///8AAACenp6Wlpbq6ur39/fKysr7+/u+vr6CgoLk5OTW1tanp6fo6Ojy8vKNjY1eXl7Pz8/d3d20tLRubm6goKBmZmaXl5cdHR1ZWVl5eXmwsLCHh4ckJCQ7OzvMzMxLS0sODg4XFxctLS03NzdQUFBHR0d+fn4oKChbW1szMzMkZuILAAAOEElEQVR4nNVd60LqvBKlchW0XEUEZFMVdfv+D3gEddvMTJKZZKb9zvqpbchqkrkn6XSMMFo/Fnw8rgdWHTFC+Sqg94Vjv+1OS9CvxASL4mnYdrcFWCcQLIpt293mY5xEsCh6bXecjbtEhru2O87GdSLDadsdZ2OfyHDfdsfZSJ2lN213nI1USXPbdsf5mCURXLfdbQHKJIb/V0ZN71nM76Vsu9NC7GSW6euyjU725zfbh/NgPD2ftt1RqsVxHyB2n9jm7ai7Pb5XRfV+mO1386ThH1x/wO5sVsuUpaLNcDhaPaEpPp3LGrn1WiUzuR/XDTDsilsb+Kz6pyv+JJsEhf2jdMVoMrzZhLo2W7AaGZ9CjZyxkY2jHsNlrGfFA8NoYNmUfyVLW4vhmCWdYy1OgrOgBoGjo8SQa+xuJqFWbpitFBITS4ehwBAMGPBbfitF8cGdqRoMe9y5dYE3HCKNrjBdAQWGC2HPZnQzcodg3BBDKcGiOFHNPIibYVLMZpjibhIUUyIPh6DYUmM4OST0bQVbEUjRH3wwFb/COhwgGzmOO7cJ+Uwv2MabiuUdN2cQ3Akmdlh5YbFystvPkCNQw9NsupzwHBbxMqrqb0+FLx8ZZvx4t31nNvdyvWRontujsJfXtc4IX41O0N5yJWyy2GyXURNCOlV/Rb1M1a8is2oylWQO6zjcRdRPX/bhHn7ek4mZUbAPi30lag3ivRsmORK19iNsog5hDX9DA1jecVdeCIdd6Df6fwVNfev9W8Erobi7N74gxyrkrEtU91c7fEG6CcygXerio3EILIZxSP+4+BKn7Mf9LmE/ZLckovLPlyF/tlwmF/fhO98P9lOzacm/yM9unS1Lbvd8VujQYPz+wcuROy7nacoz2DY+KybBZJeg8q3HW57X//5pfrAePHoqQQa68oXCwSNXh7zESMkbbk9UoGSv+JfZ9mq3HEwW49vxYjJY7q7e1mw17Au7sDTjgDXLrulf4Lz69NANOA+L0fTEEf2eqfrGePWGUzdBl0j0orNkw3IZOr3RdXRNPdAfiSElrxnhGdpLjQ3gainJxpXLWByMHsa4HF93ojEQkmDEOlwlVBoOB+Fw7ZoUdqEAwgWHTkwYXlHtzkNvnMLeRwiDoHdECtWrSP8fO1X4ATJUFLBkq25ecVr/JuCekHZcZKJWEauUEjJDfzThI334fjHwt09axhHPoVOF/ktpIn8K4fhHgd8ZE+8qJ5MlwfVbdUKC+oFozrsED8JMehALr2ilgtAhffAYkqWvRGO+YNBBu0574VO3VOYyoJpfOwHpRYhnn+SyqIbxhWQIf2PoJ7EKrFPCHvGYSVZVk56+ET/nj8RM/TFIYtrR4+0z/hXgSd0TAtDrQCy9oURC09Or37YolDYOUWLJb9wsfFOY8JdIV+nFuiZ0THroxCh6pO/nf0j9+ohbIKdoE3XLpLojKJJ676zwyKAOXlqkl9XMVh5SqOJvS6638xqixBBeW9Q0f25qf8Qt5R5gpUGt2YsNhHU+XoQ74mVPaMMElBmHdTB+6uTpPVL1E+IHPKENI1CaGJmJffTItyfg+fMveBPZFpS4QKsErdjvvwPTASsbQkppuEkyEKbJO3oICPwfpQ5UInqNWASafgQXhNmC/UUPFWcGoNEhnGhWHY06CMcNWV7OSNdWUk0ao2Iiot12CHY6fxhdqcWZP2p/rslKuHqxfCq0XHk5CN0PA6m1LIVjtvwLraLADPafmxcyv8Di5i985J/cBFS+1X4Fn8fKMkdNDJf77X6Us98XKw3k83///QD+XNLjgzcw5Sj6na9TAmD7GAanlvSfv6qGIG9cppFjqv1mGXJcEuQlIdl4mY9EycFZZkI1h6Y94VWxUW8sZy2jkDGcEhST73/A6CGWozneRL0dtN4FwCsHytOTT5/NoVeIfM+cT+/q1RyVinQGtDMX3NaRR5HlTrhSMMtwR9Im9XvBCMlLTq9AqJVMabHxAnr2nNYMEjN5QSdNhqhcNC0iXYFWMj1CTYZY8Ws0QmUxJFBliEIv/vIpL1AcNTfspMsQzVO5KQi9QvluTwBdhqgMQ9w/qOyfcnukzRBFl6RblGF8NN9l0mYIRb100zR4/ZjdIXWGSNjI3obhY4W4hTpDGF6R+WQgjK4R3lZnCF07HFsMAAbueBsNw9BnCFMxkvgRiJCqHKuizxBmNAXdhFW1GkNowRAOIt8oAaqCKquRw4AhzO7yGwVyRieEb8EQyAt2jAV4vig8lQYLhtCF5VaFABda6Zw4E4ZAb3ODEKDyWunARhOGwAPa8N4Ck1TrvEYThjBhyLO9gF+ilSq0YQjSUbxzCd1JmhPZdGDDELgILCcPeM9qpzUaMQRikaP0gXhSy4YaMQRSgyP43YSh2iS1YgimKcc2dd/Qq5qxYuimHhgjAkZdr3LNiiGw3OJeAgiT6p3WaMUQxMziC9FVoblh4BqsGIJ4TdxAcb9I6rmGBMwYuiVdUcMNOL+KhSVmDMFCjK0r4eMCmDEEOeGYlekKGiXX8AIzhiCxH0uRuYJG8xx4O4ZuQCqmwV3BpFlEasfQnXfkQWY1yOa0BHYMXdkREaZg1WqWqtsxBN5QOCYBbDbFbhgyBBNPcoRPYokDDUOGldN02JR2nUNie1E6DBm6KZpwqtO1gFQ3HBgy3Aqadp9VtEpNGbrjEi58dEsbVXeGGjJ011bYTHF3NKrWOxsydOVjOJ3rmniqW9MMGboqP+zTVs6zqrsODBm6Gf2wjnMe1cmM/sC1HlUZupnSsNnmMlTdX+gKPFWGrtkWDre5DDXv1AAWrypDEJgIPmvHEFQVqDIEXy/4rBlDWN6jun0xnaHiTnS4hUBVTLs7QMPrsHKe1ZOlsIpM1WsBkiacYXOrMNSOg0BbJHS3ubtebbgiww3TqAUx4GkFytvAXZsmHCCUeFp8oI0bylc7uXZpuMDJ/dhavgXcuJFdUQ3gFtOGfQs3Z2xT9KJQUQ3g1qSH/XbJs1yg/WHqp2m4xxGEZ4i7ZVTnMjsoZnQKAeuQ+O2uVBJV3fqA9oLrnxfinogQniKgYlPj563FTAdaYmEtDurEFD433FykLmbQsR2ROrzKeThf5RtbMxe4lV+xJLBbdZvvAdiLGaiNYrknN2CanT9sQMzAr/gWedr9HtmlGFDMmNxpLMt5AhMys3oWihm9GrIagEUR8zxL2eOixozOBgMrIWrVV87jeZYpFDPolA4VuHsn4tPE7VWW6GtEzEDxH88IgsNMcn66AWumg4yUuIIDdluGzodihllILwWocWJEXtwX0sW7vdP0BVB4z3jDdUXSg2LwqEwLa+YMN3jGiQCBhZgaUWxIzMBVxbEzQRIgVV/AwxxtxAw6To/1Hd39FonHfTTgNH3B/ZI8aQa+SlJYuBlrpoOsTJ5gTHoJoCkxAzeUMK1MsHct4XfR4XhmZ7m6P8NVueC7JES+m7FmOuhgBe4ZYmCayp1EqCnMxAw8V4HtCgFJL5Y18FwUswOVwVjw7UJwer64gA8YUjZO0xlAoPGr1OB+fGmqaJ/3Ohvw9F/BD4EDL6X5C3f9m4kZeJ6cZK7AczGEo+C4FUZOUwcPoWi5g8KCWIQOoi5q7M5zBUES2ZmOMOUn1di/LpjdHIWHYcnC1/CkL3Ge7ce4NTywFh5RLYx8wutBxGHF3tV6trU8kBdahlL7GcYg8s5MtACsQRLrJHgemtLpGGqAkkJ+rC0KJClu1FMAckATugdXok5SXwvwNOGUk4nRwYltnuMNgU4eTZph6MqP/848RXM0MZULL32w8xGkgLf/pDqgKBbR9K0dPqDbGpIdUHTDk2rxfjJQsDm91BFpjCelE5WygM/zznBAkbCJFTo0AXS3UdbiQTe7NXtDEAV0d1heOQW+Jaht6w1frZVZb4/vwWrmJjIf8C0l2QIe3w/e1i0zZ+D7gvIlA5ZcLeoM4u4whUAecUGP9Z2HPhAEVdYMcRtoOxSJ6/+UqsjwUmyFIjGCR6WmqYs8m1+L1FXLat4OdXde0zevUXfeKn5m6i5ai0uO/aCuBlbVzNTtgya1oh5Q99gq+3Iw9HbGQ1OeRkldHq4eTKfurK3sbnOug7yv2cAFIC88bsLrJ2/nVj125QfkLfQmv1RHSWhjs5+l74W29TXoi9HNvitN0XAYS3LeWP4ifX28Waz4iv45ab5WBEppfOJoIVQH5FXiljnXC8h7ys8TR7uua0xKmKKBMAp50fll7mgWlfQ866GR7Al5SfsFey2OY8q8uKBqxKfpw6zBL7YaHZjQIvuMY1PJIXg5Xw2zXPU48n+/5lLtpBn1i2l6AGAca1qRRQCRXnzicJVCsndDuRAtUIwTPOO5KwurLq4+WO02QJFH8IxqteQZAovdumK3ak6RT/ALx/1y4lci5WI59Wn2lihKCX5hc9pO70Z/5oteOewM+2VvMR8su9tXj1nWJkWPWdowDClSI+g1P5RAtW9GkXJmRp3SkuOqJA3hhHtVOUCXmxbfdrDfTM7E9uKwUBRtzFOCx4+h37MYx+sfGUxQtPHy/QQ/UXYrVXrVfS0Yiyk2sbG/QK7aMm50cfEKmsYULYLRiCH2RSdvqCcpmOJVhiiahNurGMFLV/zOHQ9b2v0CFG12UrmSxhtN6I+SRevj3r91waWoeWnDL5wsYjhcMt/zPIU6TjeC4+KN9jPWamvi8aByMEUFVV7MrubxhVWjaJYu+UeRG6oYj6ansHn9sb4fcAfkXw7KMB/Umz5/Tqc7WTyo3/szupm+rY4v75unqqg2z4fTenvdXY7mpUwklvfHojhMZVP0fw+voZsoPhEKAAAAAElFTkSuQmCC"
+                        alt="">
+                </div>
+
+                <div class="payx">
+                    <h3><a href="">JavaScript</a></h3>
+                    <p>JavaScript adds rich interactivity to web pages, so you can build websites that help users to
+                        perform tasks and accomplish goals.</p>
+                </div>
+
+                <div class="pay-three"><button><a href="">Learn more</a></button></div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="sec_2">
+            <h2>Learn the web platform</h2>
+            <div class="sec_1A">
+                <p>New to the web platform? We've got you covered! Dive into each layer, with courses curated
+                    specifically for <br>beginners to HTML, CSS, and JavaScript.</p>
+
+                <div class="sec_5B">
+                    <button><a href="">Start Learning</a></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="name">
+            <div class="name_one">
+                <img src="https://web.dev/static/learn/html/card_720.png" alt="">
+
+                <div class="AI-onx">
+                    <h3><a href="">Learn HTML</a></h3>
+                    <p>A solid overview of HTML for developers, from novice to expert level HTML.</p>
+                </div>
+
+                <div class="AI-one"><button><a href="">Start course</a></button></div>
+            </div>
+
+            <div class="name_two">
+                <img src="https://web.dev/static/learn/css/card_720.png" alt="">
+
+                <div class="optimiz">
+                    <h3><a href="">Learn CSS</a></h3>
+                    <p>A guide to CSS with modules covering everything from accessibility to z-index.</p>
+                </div>
+
+                <div class="optimize-two"><button><a href="">Start course</a></button></div>
+            </div>
+
+            <div class="name_three">
+                <img src="https://web.dev/static/learn/javascript/card_720.png" alt="">
+
+                <div class="pay-z">
+                    <h3><a href="">Learn JavaScript</a></h3>
+                    <p>An in-depth course on the basics of JavaScript.</p>
+                </div>
+
+                <div class="pay-three"><button><a href="">Start course</a></button></div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="sec_3">
+            <h2>Keep up on web development news</h2>
+            <div class="sec_3A">
+                <p>Read our blog to learn the latest news in web development, including new web platform features,
+                    updates to Baseline, AI,Core <br> Web Vitals, and more.</p>
+
+                <div class="img_3">
+                    <img src="https://web.dev/static/images/blog-header_720.png" alt="">
+                </div>
+
+            </div>
+            <div class="btn-1">
+                <button><a href="">Read the blog</a></button>
+            </div>
+        </div>
+    </section>
+
+    <section class="web-1">
+        <div class="bsection">
+            <div>
+                <h2>Baseline</h2>
+
+                <p>Get up to speed with the latest updates and news on Baseline.</p>
+
+                <button><a href="#">More on Baseline</a></button>
+            </div>
+
+            <div>
+                <h3>March 2026 Baseline monthly digest</h3>
+
+                <p>Read about various happenings with Baseline during March 2026.</p>
+
+                <h3>January 2026 Baseline monthly digest</h3>
+
+                <p>Read about various happenings with Baseline during January 2026.</p>
+            </div>
+
+            <div>
+                <h3>February 2026 Baseline monthly digest</h3>
+
+                <p>Read about various happenings with Baseline during February 2026.</p>
+
+                <h3>December 2025 Baseline monthly digest</h3>
+
+                <p>Read about various happenings with Baseline during December 2025.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="web-2">
+        <div class="bsection-2">
+            <div>
+                <h2>CSS and UI design</h2>
+
+                <p>Learn the latest tips and techniques to use in your work, right now.</p>
+
+                <button><a href="">Explore CSS</a></button>
+            </div>
+
+            <div>
+                <h3>Adapting typography to <br>user preference using CSS</h3>
+
+                <p>Adapt a font to your users' preferences, so they're maximally comfortable reading your content.</p>
+
+                <h3>What are source maps?</h3>
+
+                <p>Improve web debugging experience with source maps</p>
+            </div>
+
+            <div>
+                <h3>New CSS color spaces and functions in all major engines</h3>
+
+                <p>All major engines now support the new CSS color <br> spaces and functions. Find out how they can
+                    bring <br>vibrancy to your designs.</p>
+
+                <h3>CSS subgrid</h3>
+
+                <p>Subgrid is now interoperable across all three major engines. Find out how to use it.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="web-3">
+        <div class="bsection-3">
+            <div>
+                <h2>Core Web Vitals</h2>
+
+                <p>Build faster websites and apps by<br>understanding Core Web Vitals and other metrics.</p>
+
+                <button><a href="">Explore Web Core Vitals</a></button>
+            </div>
+
+            <div>
+                <h3>The most effective ways to improve Core Web Vitals</h3>
+
+                <p>A collection of best practices for optimizing websites'<br>Core Web Vitals performance based on the
+                    state of <br>the web.</p>
+
+                <h3>Common misconceptions about how to optimize LCP</h3>
+
+                <p>Explore common misconceptions about optimizing<br>Largest Contentful Paint by looking beyond
+                    image<br>optimization and considering factors like Time to First Byte and resource load delay.</p>
+            </div>
+
+            <div>
+                <h3>How to optimize INP</h3>
+
+                <p>Learn how to optimize for the Interaction to Next Paint metric</p>
+
+                <h3>Best practices for measuring Web Vitals in the field</h3>
+
+                <p>Guidance for collecting and reporting Web Vitals quickly and reliably.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="web-4">
+        <div class="bsection-4">
+            <div>
+                <h2>Progressive Web Apps</h2>
+
+                <p>Create capable web experiences.</p>
+
+                <button><a href="">More on PWA</a></button>
+            </div>
+
+            <div class="praise">
+                <h3>Learn PWA</h3>
+
+                <p>A course that breaks down every aspect of modern progressive web app development.</p>
+
+                <h2>New patterns for amazing apps</h2>
+
+                <p>Dive into a fantastic collection of new patterns for amazing apps, including clipboard patterns, file
+                    patterns, and advanced app patterns.</p>
+            </div>
+
+            <div>
+                <h3>TransformStream is now supported cross browser.</h3>
+
+                <p>Now that transform streams are supported<br>in Safari, Firefox, and Chrome they are finally ready for
+                    prime time.</p>
+
+                <h3>Project Fugu API showcase</h3>
+
+                <p>On the Chrome Developers site, explore capabilities APIs.</p>
+            </div>
+        </div>
+    </section>
+<section class="web-5">
+        <div class="bsection-5">
+            <div>
+                <h2>Accessible for all</h2>
+
+                <p>Learn how to make your sites more accessible for people with disabilities, whether permanent,
+                    temporary, or situational.</p>
+
+                <button><a href="">More on accessibility</a></button>
+            </div>
+
+            <div>
+                <h3>Learn Accessibility</h3>
+
+                <p>A course that breaks down every aspect of modern progressive web app development.Our new course is a
+                    great entry point and reference for accessibility topics.</p>
+
+                <h3>Building the main navigation for a websites</h3>
+
+                <p>This tutorial describes how to build an accessible main navigation of a website. You learn about
+                    semantic HTML, accessibility, and how using ARIA attributes can sometimes do more harm than good.
+                </p>
+            </div>
+
+            <div>
+                <h3>Testing web design color contrast</h3>
+
+                <p>An overview of three tools and techniques for testing and verifying accessible color contrast of your
+                    design</p>
+
+                <h3>Community highlight: Melanie Sumner</h3>
+
+                <p>Read our interview with Melanie, a software engineer who specializes in digital accessibility</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="web-6">
+        <div class="bsection-6">
+            <div>
+                <h2>Payments and identity</h2>
+
+                <p>Find the latest techniques and best<br>practices for payments and helping users safely log <br>into
+                    your sites and apps.</p>
+
+                <button><a href="">More on identity</a></button>
+            </div>
+
+            <div>
+                <h3>Create a passkey for passwordless logins</h3>
+
+                <p>Passkeys make user accounts safer, simpler, easier to use.</p>
+
+                <h3>Web payments overview</h3>
+
+                <p>Learn more about Web Payments and how they work.</p>
+            </div>
+
+            <div>
+                <h3>Sign in with a passkey</h3>
+
+                <p>Create a sign in experience that uses passkeys<br>while still accommodating existing password users.
+                </p>
+
+                <h3>Payment and address form best practices</h3>
+
+                <p>Maximize conversions by helping your users complete <br>address and payment forms as quickly and
+                    easily as possible.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="form">
+        <header>
+
+            <div class="form-1">
+                <h2>Developer Newsletter</h2>
+                <p>Get the latest news, techniques and updates straight to your inbox</p>
+            </div>
+
+        </header>
+
+        <div class="form-2">
+            <div class="first-name">
+                <label for="input">First Name</label><br>
+                <input type="name" placeholder="First Name">
+            </div>
+
+            <div class="last-name">
+                <label for="input">Last Name</label><br>
+                <input type="name" placeholder="Last Name">
+            </div>
+
+        </div>
+
+
+        <div class="Email">
+            <label for="input">Your Email</label><br>
+            <input type="email" placeholder="Your Email">
+        </div>
+
+        <div class="country">
+            <label for="input">Country</label><br>
+            <input type="email" placeholder="United States">
+        </div>
+
+        <div class="notice">
+            <p>
+                Don't worry, no spam here! Your information will only be used for web.dev and Chrome <br> related
+                updates and our emails are typically no more than 1-2 times a month. You can <br> unsubscribe anytime.
+            </p>
+        </div>
+
+        <div class="country">
+            <input type="checkbox" name="" id="">
+            Add me to the web.dev mailing list.
+        </div>
+
+        <div class="country">
+            <input type="checkbox" name="" id="">
+            I accept Google's <a href="">Terms and Conditions</a> and acknowledge that my information <br> will be used
+            in accordance with Google's <a href="">Privacy Policy.</a>
+        </div>
+
+        <div class="recaptcha">
+            <div class="verify">
+                <input type="checkbox" name="" id="">
+                i'm not a robot
+            </div>
+        </div>
+
+        <div class="country">
+            <button>SUSCRIBE</button>
+        </div>
+    </section>
+
+
+    <!-- THIS IS THE FOOTER PART OF MY WEB PAGE -->
+
+    <div class="footer">
+        <div class="footer-one">
+            <img src="https://www.gstatic.com/devrel-devsite/prod/vb08cbdb02acf7f66ad9727ddfba9d81df8806422eb5dd63dba194c9c8c7997f7/web/images/lockup.svg"
+                alt=""> <br>
+            We want to help you build beautiful, accessible, fast, and secure websites that <br> work cross-browser, and
+            for all of your users. This site is our home for content <br>to help you on that journey, written by members
+            of the Chrome team, and <br> external experts.
+        </div>
+
+        <div class="list-section">
+
+            <div class="footer-two">
+                <li>Contribute</li>
+                <li>File a bug</li>
+                <li>See open issues</li>
+            </div>
+
+
+            <div class="footer-two">
+                <li>Related Content</li>
+                <li>Chrome for Developers</li>
+                <li>Chromium updates</li>
+                <li>Case studies</li>
+                <li>Podcasts & shows</li>
+            </div>
+
+            <div class="footer-two">
+                <li>Follow</li>
+                <li>@ChromiumDev on X</li>
+                <li>YouTube</li>
+                <li>Chrome for Developers on LinkedIn</li>
+                <li>RSS</li>
+            </div>
+        </div>
+    </div>
+    <br>
+    <br>
+    <hr>
+
+    <nav class="end-nav">
+        <ul>
+            <li>Terms | Privacy</li>
+        </ul>
+
+        <button>English</button>
+    </nav>
+
+</body>
+
+</html>
+   
